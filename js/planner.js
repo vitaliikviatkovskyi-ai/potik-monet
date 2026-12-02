@@ -545,10 +545,10 @@ try {
       [120000, 0, 10000, 'Ноутбук і курси'],
       [200000, 0, 5000, 'Резервний фонд']
     ][index];
-    if (template) link.href = 'index.html?' + goalQuery({
+    if (template) link.href = 'result.html?' + goalQuery({
       id:'', title:template[3], targetAmount:template[0], savedAmount:template[1],
       monthlyContribution:template[2], annualReturn:0
-    }) + '#simulator';
+    });
   });
 } catch (error) {
   const note = document.createElement('p');
