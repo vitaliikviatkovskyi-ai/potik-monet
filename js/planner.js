@@ -540,7 +540,6 @@ try {
   if (document.querySelector('.shared-main')) renderShared();
   document.querySelectorAll('.demo-main a[href="result.html"]').forEach((link, index) => {
     const template = [
-      [12000000, 2500000, 150000, 'Ferrari'],
       [1500000, 0, 25000, 'Квартира'],
       [120000, 0, 10000, 'Ноутбук і курси'],
       [200000, 0, 5000, 'Резервний фонд']
