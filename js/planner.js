@@ -538,17 +538,6 @@ try {
   if (document.querySelector('.result-main')) renderResult();
   if (document.querySelector('.goals-main')) renderGoals();
   if (document.querySelector('.shared-main')) renderShared();
-  document.querySelectorAll('.demo-main a[href="result.html"]').forEach((link, index) => {
-    const template = [
-      [1500000, 0, 25000, 'Квартира'],
-      [120000, 0, 10000, 'Ноутбук і курси'],
-      [200000, 0, 5000, 'Резервний фонд']
-    ][index];
-    if (template) link.href = 'result.html?' + goalQuery({
-      id:'', title:template[3], targetAmount:template[0], savedAmount:template[1],
-      monthlyContribution:template[2], annualReturn:0
-    });
-  });
 } catch (error) {
   const note = document.createElement('p');
   note.className = 'demo-saved-notice is-error';
